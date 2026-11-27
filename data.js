@@ -24,9 +24,9 @@ window.CLASSROOM = {
     { id: 'm1', label: 'ม.1', code: 'ว21104', subject: 'วิทยาการคำนวณ 1', theme: 'กู้เมืองดิจิทัล' },
     { id: 'm2', label: 'ม.2', code: 'ว22104', subject: 'วิทยาการคำนวณ 2' },
     { id: 'm3', label: 'ม.3', code: 'ว23104', subject: 'วิทยาการคำนวณ 3' },
-    { id: 'm4', label: 'ม.4', code: 'ว31141', subject: 'วิทยาการคำนวณ 4' },
-    { id: 'm5', label: 'ม.5', code: 'ว32142', subject: 'วิทยาการคำนวณ 5' },
-    { id: 'm6', label: 'ม.6', code: 'ว33143', subject: 'วิทยาการคำนวณ 6' }
+    { id: 'm4', label: 'ม.4', code: 'ว31141', subject: 'วิทยาการคำนวณ 1' },
+    { id: 'm5', label: 'ม.5', code: 'ว32142', subject: 'วิทยาการคำนวณ 2' },
+    { id: 'm6', label: 'ม.6', code: 'ว33143', subject: 'วิทยาการคำนวณ 3' }
   ],
 
   plans: [
@@ -40,7 +40,10 @@ window.CLASSROOM = {
   ],
 
   media: [
-    // { grade: 'm1', title: 'สไลด์คาบ 1', url: 'https://...', type: 'slide' }
+    { grade: 'm1', title: 'ใบสรุป: กู้ไฟฉุกเฉิน เรียงคำสั่งให้ถูกลำดับ', detail: 'อัลกอริทึม ลำดับมีผล และข้อตกลงใช้คอมพิวเตอร์อย่างปลอดภัย · มีข้อลองตอบพร้อมเฉลย', url: 'files/media/m1-w21104-p01-emergency-power.html', type: 'note' },
+    { grade: 'm3', title: 'ใบสรุป: ข่าวนี้จริงไหม ดูแหล่งที่มาและเวลา', detail: 'ข่าวลวงกับข้อเท็จจริง · แชร์ เตือน หรือพักไว้ตรวจก่อน · มีข้อลองตอบพร้อมเฉลย', url: 'files/media/m3-w23104-p01-source-and-time.html', type: 'note' },
+    { grade: 'm5', title: 'ใบสรุป: ข้อมูลมีคุณค่า ขายเดา หรือ ขายด้วยข้อมูล', detail: 'เลือกข้อมูลที่ตรงคำถาม · ค่าเฉลี่ย · สูตรกำไร · มีข้อลองตอบพร้อมเฉลย', url: 'files/media/m5-w32142-p01-data-value.html', type: 'note' }
+    // รอครูยืนยันว่าสอนครบทุกห้องแล้ว: m1-w21104-p03-abstraction.html · m1-w21205-p01-three-views.html
   ],
 
   clips: [
