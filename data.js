@@ -45,13 +45,5 @@ window.CLASSROOM = {
 
   clips: [
     // { grade: 'm1', title: 'คาบ 1 ส่งให้สั้นที่สุด', url: 'https://youtu.be/xxxxxxxxxxx', note: '' }
-  ],
-
-  // วิชาการงานอาชีพ (ครูท่านอื่นส่งมาให้ใส่)
-  work: {
-    teacher: '',
-    items: [
-      // { title: '...', url: '...', type: 'pdf' }  หรือคลิป { title: '...', url: 'https://youtu.be/...', type: 'video' }
-    ]
-  }
+  ]
 };
