@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>ห้องเรียนออนไลน์ วิชาคอมพิวเตอร์ · โรงเรียนนาหนังพัฒนศึกษา</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Kanit:wght@400;500;600;700&family=Sarabun:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --night:#1B1F4B; --night2:#2A2F6B; --amber:#F5B83D; --amber-d:#94600A;
+  --paper:#FBF6EC; --card:#FFFFFF; --ink:#1E1B2E; --mute:#6B6880; --line:#ECE4D3;
+  --leaf:#2F8F6B; --rose:#E0566B; --r:18px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:70px}
+body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.65 Sarabun,system-ui,sans-serif}
+h1,h2,h3,.k{font-family:Kanit,Sarabun,sans-serif}
+a{color:inherit}
+.wrap{max-width:1040px;margin:auto;padding:0 18px}
+
+/* ---------- hero ---------- */
+.hero{position:relative;overflow:hidden;color:#fff;
+  background:linear-gradient(160deg,var(--night) 0,var(--night2) 100%);
+  padding:56px 0 86px}
+.stars{position:absolute;inset:0;pointer-events:none;opacity:.7;
+  background-image:radial-gradient(1.5px 1.5px at 20% 30%,#fff 50%,transparent 51%),
+  radial-gradient(1px 1px at 70% 20%,#fff 50%,transparent 51%),radial-gradient(1.5px 1.5px at 85% 55%,#fff 50%,transparent 51%),
+  radial-gradient(1px 1px at 40% 70%,#fff 50%,transparent 51%),radial-gradient(1px 1px at 55% 40%,#fff 50%,transparent 51%),
+  radial-gradient(1.5px 1.5px at 10% 80%,#fff 50%,transparent 51%),radial-gradient(1px 1px at 92% 15%,#fff 50%,transparent 51%)}
+.hero .wrap{position:relative;display:grid;grid-template-columns:1.25fr .75fr;gap:28px;align-items:center}
+.badge{display:inline-flex;gap:8px;align-items:center;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.22);
+  padding:6px 14px;border-radius:999px;font-size:14px}
+.hero h1{font-size:clamp(30px,6vw,52px);line-height:1.15;margin:14px 0 10px;font-weight:700;letter-spacing:-.5px}
+.hero h1 em{font-style:normal;color:var(--amber)}
+.hero p.lead{font-size:18px;opacity:.88;margin:0 0 22px;max-width:34em}
+.cta{display:flex;gap:10px;flex-wrap:wrap}
+.btn{display:inline-flex;align-items:center;gap:8px;text-decoration:none;font-family:Kanit;font-weight:500;
+  padding:12px 20px;border-radius:14px;transition:transform .15s}
+.btn:hover{transform:translateY(-2px)}
+.btn.pri{background:var(--amber);color:var(--night);box-shadow:0 6px 0 var(--amber-d)}
+.btn.ghost{border:1.5px solid rgba(255,255,255,.4);color:#fff}
+.lantern{justify-self:center;width:min(260px,70vw);aspect-ratio:1;position:relative}
+.lantern .glow{position:absolute;inset:0;border-radius:50%;background:radial-gradient(circle,rgba(245,184,61,.55) 0,rgba(245,184,61,0) 65%);animation:pulse 4s ease-in-out infinite}
+.lantern .icon{position:absolute;inset:18%;display:grid;place-items:center;font-size:clamp(80px,16vw,120px);filter:drop-shadow(0 10px 20px rgba(0,0,0,.35))}
+@keyframes pulse{50%{transform:scale(1.08);opacity:.8}}
+.wave{position:absolute;left:0;right:0;bottom:-1px;height:60px;color:var(--paper)}
+
+/* ---------- nav ---------- */
+nav.top{position:sticky;top:0;z-index:20;background:rgba(251,246,236,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+nav.top .wrap{display:flex;gap:4px;overflow-x:auto;padding:8px 18px;scrollbar-width:none}
+nav.top a{white-space:nowrap;text-decoration:none;font-family:Kanit;font-size:15px;padding:8px 14px;border-radius:12px;color:var(--mute)}
+nav.top a:hover,nav.top a.on{background:#fff;color:var(--night);box-shadow:0 1px 0 var(--line)}
+
+/* ---------- sections ---------- */
+section{padding:48px 0 8px}
+.sh{display:flex;align-items:end;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-bottom:18px}
+.sh h2{font-size:clamp(24px,4vw,32px);margin:0;color:var(--night);line-height:1.2}
+.sh h2 small{display:block;font:500 14px Sarabun;color:var(--amber-d);letter-spacing:.5px;margin-bottom:4px}
+.chips{display:flex;gap:6px;flex-wrap:wrap}
+.chip{border:1.5px solid var(--line);background:#fff;border-radius:999px;padding:6px 14px;font:500 14px Kanit;cursor:pointer;color:var(--mute)}
+.chip.on{background:var(--night);border-color:var(--night);color:#fff}
+
+/* teacher */
+.teacher{display:grid;grid-template-columns:200px 1fr;gap:26px;background:var(--card);border:1px solid var(--line);border-radius:24px;padding:26px;box-shadow:0 10px 30px -18px rgba(27,31,75,.35)}
+.avatar{width:200px;aspect-ratio:4/5;border-radius:20px;overflow:hidden;background:linear-gradient(160deg,var(--night),var(--night2));display:grid;place-items:center;font-size:84px}
+.avatar img{width:100%;height:100%;object-fit:cover}
+.teacher .nm{font:600 26px Kanit;color:var(--night);margin:0}
+.teacher .pos{color:var(--amber-d);font-weight:600;margin:2px 0 12px}
+.facts{display:grid;gap:10px;margin:0}
+.facts div{display:grid;grid-template-columns:120px 1fr;gap:10px;border-top:1px dashed var(--line);padding-top:10px}
+.facts dt{color:var(--mute);font-size:14px}.facts dd{margin:0}
+.subj{display:flex;flex-wrap:wrap;gap:6px}
+.subj span{background:var(--paper);border:1px solid var(--line);border-radius:10px;padding:2px 10px;font-size:14px}
+
+/* grade cards */
+.grades{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:12px;margin-top:6px}
+.g{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:16px;cursor:pointer;text-align:left;font:inherit;color:inherit;transition:.15s}
+.g:hover{transform:translateY(-3px);box-shadow:0 12px 24px -14px rgba(27,31,75,.4)}
+.g b{font:700 28px Kanit;color:var(--night);display:block;line-height:1}
+.g span{font-size:13px;color:var(--mute)}
+.g i{font-style:normal;display:inline-block;margin-top:10px;font-size:12px;background:#FFF1D2;color:var(--amber-d);border-radius:8px;padding:1px 8px}
+.g i.zero{background:#F1EFF6;color:var(--mute)}
+
+/* item list */
+.list{display:grid;gap:10px}
+a.item{display:grid;grid-template-columns:52px 1fr auto;gap:14px;align-items:center;text-decoration:none;background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:14px 16px;transition:.15s}
+a.item:hover{border-color:var(--amber);transform:translateX(3px)}
+.ft{width:52px;height:52px;border-radius:14px;display:grid;place-items:center;font-size:26px;background:#FDECEC}
+.ft.slide{background:#FFF1D2}.ft.doc{background:#E6EEFF}.ft.sheet{background:#E3F5EC}.ft.link{background:#EEEAF8}.ft.video{background:#FDE3E7}
+.item .t{font:500 17px Kanit;color:var(--night);line-height:1.35}
+.item .d{font-size:14px;color:var(--mute)}
+.item .tag{font:500 12px Kanit;background:var(--night);color:#fff;border-radius:8px;padding:1px 8px;margin-right:6px;vertical-align:2px}
+.item .go{font:500 14px Kanit;color:var(--amber-d);white-space:nowrap}
+.empty{border:2px dashed var(--line);border-radius:var(--r);padding:28px;text-align:center;color:var(--mute);background:rgba(255,255,255,.5)}
+.empty .k{font-size:32px;display:block}
+
+/* clips */
+.clips{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:16px}
+.clip{background:var(--card);border:1px solid var(--line);border-radius:var(--r);overflow:hidden}
+.player{position:relative;aspect-ratio:16/9;background:#111 center/cover no-repeat;border:0;width:100%;padding:0;cursor:pointer;display:block}
+.player::after{content:"▶";position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:64px;height:46px;border-radius:14px;background:rgba(224,86,107,.95);color:#fff;font-size:20px;display:grid;place-items:center}
+.player iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.player.playing::after{display:none}
+.clip .cp{padding:12px 14px}
+.clip .cp b{font:500 16px Kanit;color:var(--night);display:block}
+.clip .cp small{color:var(--mute)}
+.note{font-size:13px;color:var(--mute);margin-top:12px}
+
+/* work */
+.workbox{background:linear-gradient(135deg,#FFF7E3,#FDEFD3);border:1px solid #F3DDAE;border-radius:24px;padding:24px}
+
+footer{margin-top:56px;background:var(--night);color:rgba(255,255,255,.8);padding:26px 0;font-size:14px}
+footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+
+@media (max-width:760px){
+  .hero{padding:36px 0 76px}
+  .hero .wrap{grid-template-columns:1fr}
+  .lantern{display:none}
+  .teacher{grid-template-columns:1fr;padding:20px}
+  .avatar{width:140px}
+  .facts div{grid-template-columns:1fr;gap:2px}
+  a.item{grid-template-columns:44px 1fr;padding:12px}
+  .ft{width:44px;height:44px;font-size:22px}
+  a.item .go{grid-column:2}
+}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="stars"></div>
+  <div class="wrap">
+    <div>
+      <span class="badge" id="hbadge">🏫</span>
+      <h1>ห้องเรียนออนไลน์<br><em>วิชาคอมพิวเตอร์</em></h1>
+      <p class="lead">ทบทวนบทเรียน เปิดสื่อ และดูคลิปการสอนย้อนหลังได้ทุกที่ ทุกเวลา จากมือถือของนักเรียน</p>
+      <div class="cta">
+        <a class="btn pri" href="#plans">📄 แผนการสอน</a>
+        <a class="btn ghost" href="#clips">🎬 คลิปการสอน</a>
+      </div>
+    </div>
+    <div class="lantern" aria-hidden="true"><div class="glow"></div><div class="icon">💻</div></div>
+  </div>
+  <svg class="wave" viewBox="0 0 1440 60" preserveAspectRatio="none" aria-hidden="true"><path fill="currentColor" d="M0 30c240 30 480 30 720 0s480-30 720 0v30H0z"/></svg>
+</header>
+
+<nav class="top"><div class="wrap">
+  <a href="#teacher">👨‍🏫 ครูผู้สอน</a>
+  <a href="#plans">📄 แผนการสอน</a>
+  <a href="#media">🧰 คลังสื่อ</a>
+  <a href="#clips">🎬 คลิปการสอน</a>
+  <a href="#work">🛠️ การงานอาชีพ</a>
+</div></nav>
+
+<main class="wrap">
+  <section id="teacher">
+    <div class="sh"><h2><small>TEACHER</small>ครูผู้สอน</h2></div>
+    <div class="teacher" id="tcard"></div>
+  </section>
+
+  <section id="plans">
+    <div class="sh"><h2><small>LESSON PLANS</small>แผนการจัดการเรียนรู้</h2><div class="chips" data-for="plans"></div></div>
+    <div class="list" id="plans-list"></div>
+  </section>
+
+  <section id="media">
+    <div class="sh"><h2><small>LEARNING MEDIA</small>คลังสื่อการเรียนรู้</h2><div class="chips" data-for="media"></div></div>
+    <div class="list" id="media-list"></div>
+  </section>
+
+  <section id="clips">
+    <div class="sh"><h2><small>VIDEOS</small>คลิปวิดีโอการสอน</h2><div class="chips" data-for="clips"></div></div>
+    <div id="clips-list"></div>
+    <p class="note">🔒 คลิปเปิดได้เฉพาะผู้ที่มีลิงก์ กรุณาไม่เผยแพร่ต่อ</p>
+  </section>
+
+  <section id="work">
+    <div class="sh"><h2><small>CAREER &amp; TECHNOLOGY</small>วิชาการงานอาชีพ</h2></div>
+    <div class="workbox" id="work-list"></div>
+  </section>
+</main>
+
+<footer><div class="wrap"><span id="fschool"></span><span id="fupd"></span></div></footer>
+
+<script src="data.js"></script>
+<script>
+(function(){
+  var C = window.CLASSROOM;
+  var ICON = {pdf:'📄',slide:'📽️',doc:'📝',sheet:'📊',link:'🔗',video:'🎬'};
+  var GO = {pdf:'เปิด PDF',slide:'เปิดสไลด์',doc:'เปิดเอกสาร',sheet:'เปิดตาราง',link:'เปิดลิงก์',video:'ดูคลิป'};
+  var gradeOf = {}; C.grades.forEach(function(g){ gradeOf[g.id] = g; });
+  var filter = {plans:'all', media:'all', clips:'all'};
+
+  function esc(s){ return String(s == null ? '' : s).replace(/[&<>"']/g, function(c){ return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]; }); }
+  function safe(u){ u = String(u || ''); return (/^https:\/\//.test(u) || /^files\//.test(u)) ? esc(u) : '#'; }
+  function ytId(u){ var m = String(u).match(/(?:youtu\.be\/|[?&]v=|\/shorts\/|\/embed\/|\/live\/)([A-Za-z0-9_-]{11})/); return m ? m[1] : ''; }
+  function ytList(u){ var m = String(u).match(/[?&]list=([A-Za-z0-9_-]+)/); return m ? m[1] : ''; }
+  function $(id){ return document.getElementById(id); }
+
+  $('hbadge').textContent = '🏫 ' + C.school + ' · ' + C.term;
+  $('fschool').textContent = C.school + ' ' + C.province;
+  $('fupd').textContent = 'อัปเดตล่าสุด ' + C.updated;
+
+  // ครูผู้สอน
+  var t = C.teacher;
+  var subjects = C.grades.map(function(g){ return '<span>' + esc(g.label + ' ' + g.code) + '</span>'; }).join('');
+  $('tcard').innerHTML =
+    '<div class="avatar">' + (t.photo ? '<img src="' + safe(t.photo) + '" alt="ภาพครูผู้สอน">' : '👨‍🏫') + '</div>' +
+    '<div><p class="nm">' + esc(t.name) + '</p><p class="pos">' + esc(t.position) + '</p><dl class="facts">' +
+    '<div><dt>กลุ่มสาระฯ</dt><dd>' + esc(t.dept) + '</dd></div>' +
+    '<div><dt>วุฒิการศึกษา</dt><dd>' + esc(t.edu) + '</dd></div>' +
+    '<div><dt>รายวิชาที่สอน</dt><dd>วิทยาการคำนวณ ' + esc(C.term) + '<div class="subj" style="margin-top:6px">' + subjects + '</div></dd></div>' +
+    (t.contact ? '<div><dt>ติดต่อ</dt><dd>' + esc(t.contact) + '</dd></div>' : '') +
+    '</dl></div>';
+
+  // ชิปกรองชั้น
+  [].forEach.call(document.querySelectorAll('.chips'), function(box){
+    var key = box.getAttribute('data-for');
+    var used = {}; (C[key] || []).forEach(function(x){ used[x.grade] = 1; });
+    var html = '<button class="chip on" data-g="all">ทั้งหมด</button>';
+    C.grades.forEach(function(g){ if (used[g.id]) html += '<button class="chip" data-g="' + g.id + '">' + esc(g.label) + '</button>'; });
+    box.innerHTML = html;
+    box.addEventListener('click', function(e){
+      var b = e.target.closest('.chip'); if (!b) return;
+      filter[key] = b.getAttribute('data-g');
+      [].forEach.call(box.children, function(c){ c.classList.toggle('on', c === b); });
+      draw(key);
+    });
+  });
+
+  function pick(key){ return (C[key] || []).filter(function(x){ return filter[key] === 'all' || x.grade === filter[key]; }); }
+
+  function itemRow(x, showGrade){
+    var g = gradeOf[x.grade], type = x.type || 'link';
+    return '<a class="item" href="' + safe(x.url) + '" target="_blank" rel="noopener">' +
+      '<span class="ft ' + type + '">' + (ICON[type] || '🔗') + '</span>' +
+      '<span><span class="t">' + (showGrade && g ? '<span class="tag">' + esc(g.label + ' ' + g.code) + '</span>' : '') + esc(x.title) + '</span>' +
+      (x.detail ? '<br><span class="d">' + esc(x.detail) + '</span>' : '') + '</span>' +
+      '<span class="go">' + (GO[type] || 'เปิด') + ' ↗</span></a>';
+  }
+
+  function empty(icon, msg){ return '<div class="empty"><span class="k">' + icon + '</span>' + msg + '</div>'; }
+
+  function gradeCards(key, unit){
+    return '<div class="grades">' + C.grades.map(function(g){
+      var n = (C[key] || []).filter(function(x){ return x.grade === g.id; }).length;
+      return '<div class="g"><b>' + esc(g.label) + '</b><span>' + esc(g.code + ' ' + g.subject) + '</span><br><i class="' + (n ? '' : 'zero') + '">' + (n ? n + ' ' + unit : 'เร็ว ๆ นี้') + '</i></div>';
+    }).join('') + '</div>';
+  }
+
+  function draw(key){
+    if (key === 'plans') {
+      var p = pick('plans');
+      $('plans-list').innerHTML = p.length ? p.map(function(x){ return itemRow(x, true); }).join('') : empty('📄', 'ยังไม่มีแผนการสอนของชั้นนี้');
+    }
+    if (key === 'media') {
+      var m = pick('media');
+      $('media-list').innerHTML = m.length ? m.map(function(x){ return itemRow(x, true); }).join('') :
+        empty('🧰', 'กำลังรวบรวมสื่อการเรียนรู้ เร็ว ๆ นี้') ;
+    }
+    if (key === 'clips') {
+      var c = pick('clips');
+      $('clips-list').innerHTML = c.length ? '<div class="clips">' + c.map(function(x){
+        var id = ytId(x.url), list = ytList(x.url), g = gradeOf[x.grade];
+        var bg = id ? ' style="background-image:url(\'https://i.ytimg.com/vi/' + id + '/hqdefault.jpg\')"' : '';
+        return '<div class="clip"><button class="player" type="button" data-id="' + esc(id) + '" data-list="' + esc(list) + '" data-url="' + safe(x.url) + '"' + bg + ' aria-label="เล่นคลิป ' + esc(x.title) + '"></button>' +
+          '<div class="cp"><b>' + esc(x.title) + '</b><small>' + (g ? esc(g.label + ' ' + g.code) : '') + (x.note ? ' · ' + esc(x.note) : '') + '</small></div></div>';
+      }).join('') + '</div>' : empty('🎬', 'กำลังเพิ่มคลิปการสอน เร็ว ๆ นี้');
+    }
+  }
+
+  // คลิก ▶ แล้วค่อยโหลด YouTube (หน้าเว็บเบา เปิดเร็วบนมือถือ)
+  $('clips-list').addEventListener('click', function(e){
+    var b = e.target.closest('.player'); if (!b || b.classList.contains('playing')) return;
+    var id = b.getAttribute('data-id'), list = b.getAttribute('data-list');
+    var src = id ? 'https://www.youtube-nocookie.com/embed/' + id + '?autoplay=1&rel=0' + (list ? '&list=' + list : '')
+            : list ? 'https://www.youtube-nocookie.com/embed/videoseries?list=' + list : '';
+    if (!src) { window.open(b.getAttribute('data-url'), '_blank', 'noopener'); return; }
+    b.classList.add('playing');
+    b.innerHTML = '<iframe src="' + src + '" title="คลิปการสอน" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe>';
+  });
+
+  // การงานอาชีพ
+  var w = C.work || {items:[]};
+  $('work-list').innerHTML = (w.items && w.items.length)
+    ? (w.teacher ? '<p style="margin-top:0">ครูผู้สอน: <b>' + esc(w.teacher) + '</b></p>' : '') + '<div class="list">' + w.items.map(function(x){ return itemRow(x, false); }).join('') + '</div>'
+    : '<div style="text-align:center;padding:14px"><span style="font-size:40px">🛠️</span><h3 style="margin:6px 0;color:var(--night)">กำลังจัดเตรียม</h3><p style="margin:0;color:var(--mute)">แผนการสอนและคลิปวิชาการงานอาชีพ จะเพิ่มในหน้านี้เร็ว ๆ นี้</p></div>';
+
+  draw('plans'); draw('media'); draw('clips');
+
+  // เมนูไฮไลต์ตามส่วนที่กำลังดู
+  var links = [].slice.call(document.querySelectorAll('nav.top a'));
+  if ('IntersectionObserver' in window) {
+    var io = new IntersectionObserver(function(es){
+      es.forEach(function(en){ if (en.isIntersecting) links.forEach(function(a){ a.classList.toggle('on', a.getAttribute('href') === '#' + en.target.id); }); });
+    }, {rootMargin:'-45% 0px -50% 0px'});
+    [].forEach.call(document.querySelectorAll('main section'), function(s){ io.observe(s); });
+  }
+})();
+</script>
+</body>
+</html>
