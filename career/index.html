@@ -4,83 +4,150 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex, nofollow">
-<meta name="theme-color" content="#33421A">
+<meta name="theme-color" content="#2F5D50">
 <title>ห้องเรียนออนไลน์ วิชาการงานอาชีพ · โรงเรียนนาหนังพัฒนศึกษา</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Bai+Jamjuree:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Sarabun:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <style>
-:root{--shell:#33421A;--shell-ink:#EEF2E2;--shell-mute:#B9C49C;--ground:#EDF0E4;--line:#CFD6BC;--ink:#1F2614;--ink-2:#47513A;--card:#FFFFFF;--accent:#D9A520}
+:root{
+  --cover:#2F5D50; --spine:#23483E; --cover-ink:#F1F6F2; --cover-mute:#B9D2C7;
+  --ground:#E6EDE7; --page:#FFFFFF; --rule:#D5DED8; --ink:#1C2622; --ink-2:#4A5A53;
+  --red:#B8432F; --red-d:#963523; --stamp:#2B4C9B;
+}
 *{box-sizing:border-box}
-body{margin:0;background:var(--ground);color:var(--ink);font:16px/1.65 "Bai Jamjuree",system-ui,sans-serif}
-::selection{background:var(--accent);color:var(--ink)}
-:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:4px}
+body{margin:0;background:var(--ground);color:var(--ink);font:17px/1.6 Sarabun,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+::selection{background:#CFE0D6;color:var(--ink)}
+:focus-visible{outline:3px solid var(--stamp);outline-offset:3px;border-radius:4px}
 a{color:inherit}
-.wrap{max-width:900px;margin:0 auto;padding:0 18px}
+.wrap{max-width:860px;margin:0 auto;padding:0 18px}
 svg.i{width:20px;height:20px;flex:none;fill:none;stroke:currentColor;stroke-width:1.75;stroke-linecap:round;stroke-linejoin:round}
-header{background:var(--shell);color:var(--shell-ink);padding:24px 0 30px}
-.school{font-size:14px;color:var(--shell-mute)}
-.school b{color:var(--shell-ink);font-weight:600}
-h1{font:700 clamp(28px,6vw,44px)/1.15 "Bai Jamjuree",sans-serif;margin:12px 0 6px;text-wrap:balance}
-.by{margin:0;color:var(--shell-mute)}
-section{padding-top:32px}
-h2{font:700 24px/1.2 "Bai Jamjuree",sans-serif;margin:0 0 12px;color:var(--shell)}
-.list{display:grid;gap:10px}
-a.row{display:grid;grid-template-columns:auto 1fr auto;gap:14px;align-items:center;text-decoration:none;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:14px 16px;box-shadow:0 6px 14px -10px rgba(51,66,26,.35);transition:transform .25s cubic-bezier(.16,1,.3,1)}
-a.row:hover{transform:translateY(-2px)}
-.row .t{font-weight:600;font-size:17px}
-.row .d{font-size:14px;color:var(--ink-2)}
-.row .go{display:flex;gap:6px;align-items:center;font-weight:600;font-size:14px}
-.empty{border:2px dashed var(--line);border-radius:10px;padding:22px 18px;color:var(--ink-2);display:flex;gap:12px;align-items:center}
-.empty b{display:block;color:var(--ink)}
-footer{margin-top:44px;background:var(--shell);color:var(--shell-mute);font-size:14px}
-footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;padding-top:22px;padding-bottom:26px}
-footer a{color:var(--shell-ink);font-weight:600;text-decoration:none;border-bottom:1.5px solid var(--shell-mute);display:inline-flex;gap:6px;align-items:center}
-@media (max-width:600px){a.row{grid-template-columns:auto 1fr}.row .go{grid-column:2}}
+.tnum{font-variant-numeric:tabular-nums}
+
+/* ---------- the cover ---------- */
+.cover{background:var(--cover);color:var(--cover-ink);position:relative;padding:26px 0 34px;
+  box-shadow:inset 0 -6px 0 var(--spine)}
+.cover::before{content:"";position:absolute;left:0;top:0;bottom:0;width:14px;background:var(--spine)}
+.school{font-size:15px;color:var(--cover-mute)}
+.school b{color:var(--cover-ink);font-weight:600}
+h1{font:800 clamp(32px,7vw,52px)/1.12 Sarabun,sans-serif;margin:10px 0 22px;letter-spacing:-.01em;text-wrap:balance}
+.label{background:var(--page);color:var(--ink);border-radius:6px;padding:18px 20px 14px;max-width:560px;
+  box-shadow:0 1px 0 rgba(0,0,0,.08),0 10px 24px -14px rgba(0,0,0,.45);position:relative}
+.label .lt{font:700 15px Sarabun,sans-serif;color:var(--cover);letter-spacing:.02em;margin:0 0 6px;padding-bottom:8px;border-bottom:2px solid var(--cover)}
+.field{display:grid;grid-template-columns:auto 1fr;gap:10px;align-items:end;padding:7px 0 0}
+.field dt{font-weight:600;font-size:15px;color:var(--ink-2);white-space:nowrap}
+.field dd{margin:0;min-height:28px;border-bottom:2px dotted #9AA9A2;font-weight:600;font-size:17px;padding:0 4px 1px}
+.field dd.blank{color:#7C8B84;font-weight:400;font-size:15px}
+
+/* ---------- sections = pages of the book ---------- */
+main{padding:6px 0 40px}
+section{margin-top:28px}
+.page{background:var(--page);border-radius:6px;box-shadow:0 1px 0 rgba(0,0,0,.06),0 12px 28px -18px rgba(28,38,34,.35);overflow:hidden}
+.ph{display:flex;justify-content:space-between;align-items:baseline;gap:12px;padding:16px 20px 12px;border-bottom:2px solid var(--red)}
+h2{font:700 24px/1.2 Sarabun,sans-serif;margin:0;color:var(--cover)}
+.ph .cols{font:600 13px Sarabun,sans-serif;color:var(--red-d)}
+
+.entry{display:grid;grid-template-columns:96px 1fr auto;gap:16px;align-items:center;padding:14px 20px;border-bottom:1px solid var(--rule);text-decoration:none;transition:background .2s}
+.entry:hover{background:#F4F8F5}
+.stamp{justify-self:start;transform:rotate(-4deg);border:2px solid var(--stamp);color:var(--stamp);border-radius:4px;
+  padding:2px 7px;font:800 13px/1.25 Sarabun,sans-serif;text-align:center;opacity:.9;letter-spacing:.02em}
+.stamp small{display:block;font-weight:600;font-size:11px}
+.stamp.none{border-style:dashed;opacity:.55}
+.e-t{font-weight:700;font-size:18px;line-height:1.35}
+.e-d{font-size:15px;color:var(--ink-2)}
+.chip{display:inline-block;font-weight:700;font-size:13px;color:var(--cover);background:#E1ECE5;border-radius:4px;padding:0 7px;margin-right:6px;vertical-align:1px}
+.go{display:inline-flex;align-items:center;gap:6px;background:var(--red);color:#fff;font-weight:700;font-size:15px;padding:8px 14px;border-radius:6px;white-space:nowrap}
+.entry:hover .go{background:var(--red-d)}
+
+.none-row{display:grid;grid-template-columns:96px 1fr;gap:16px;align-items:center;padding:18px 20px;border-bottom:1px solid var(--rule);color:var(--ink-2)}
+.none-row b{display:block;color:var(--ink);font-size:17px}
+
+/* the ledger total: the one place the book's double rule appears */
+.total{display:flex;justify-content:space-between;align-items:baseline;padding:12px 20px 16px;font-weight:700}
+.total span:first-child{color:var(--ink-2);font-weight:600}
+.total .sum{font-size:20px;color:var(--ink);padding:0 4px 2px;border-bottom:4px double var(--ink)}
+
+footer{margin-top:24px;background:var(--cover);color:var(--cover-mute);font-size:15px;box-shadow:inset 0 6px 0 var(--spine)}
+footer .wrap{padding-top:24px;padding-bottom:26px}
+
+@media (max-width:600px){
+  .cover{padding-left:6px}
+  .entry{grid-template-columns:76px 1fr;gap:12px;padding:14px 16px}
+  .entry .go{grid-column:2;justify-self:start}
+  .none-row{grid-template-columns:76px 1fr;padding:16px}
+  .ph{padding:14px 16px 10px}
+  .ph .cols{display:none}
+  .total{padding:12px 16px 14px}
+  .stamp{font-size:12px;padding:2px 5px}
+}
 </style>
 </head>
 <body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
   <symbol id="i-doc" viewBox="0 0 24 24"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5M9 13h6M9 17h4"/></symbol>
   <symbol id="i-play" viewBox="0 0 24 24"><path d="M8 5.5v13l10-6.5z"/></symbol>
-  <symbol id="i-out" viewBox="0 0 24 24"><path d="M7 17 17 7M9 7h8v8"/></symbol>
-  <symbol id="i-wait" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8"/><path d="M12 8v4l3 2"/></symbol>
 </svg>
 
-<header><div class="wrap">
+<header class="cover"><div class="wrap">
   <div class="school" id="school"></div>
   <h1>ห้องเรียนออนไลน์<br>วิชาการงานอาชีพ</h1>
-  <p class="by" id="by"></p>
+  <div class="label">
+    <p class="lt">สมุดบันทึกการเรียน</p><dl style="margin:0">
+    <div class="field"><dt>วิชา</dt><dd>การงานอาชีพ</dd></div>
+    <div class="field"><dt>ภาคเรียน</dt><dd class="tnum" id="term"></dd></div>
+    <div class="field"><dt>ครูผู้สอน</dt><dd id="owner"></dd></div>
+  </dl></div>
 </div></header>
 
 <main class="wrap">
-  <section><h2>แผนการสอน</h2><div class="list" id="plans"></div></section>
-  <section><h2>คลิปการสอน</h2><div class="list" id="clips"></div></section>
+  <section aria-labelledby="h-plans"><div class="page">
+    <div class="ph"><h2 id="h-plans">แผนการสอน</h2><span class="cols">วันที่ · รายการ · เปิดดู</span></div>
+    <div id="plans"></div>
+  </div></section>
+
+  <section aria-labelledby="h-clips"><div class="page">
+    <div class="ph"><h2 id="h-clips">คลิปการสอน</h2><span class="cols">วันที่ · รายการ · เปิดดู</span></div>
+    <div id="clips"></div>
+  </div></section>
 </main>
 
-<footer><div class="wrap">
-  <span id="foot"></span>
-</div></footer>
+<footer><div class="wrap" id="foot"></div></footer>
 
 <script src="data.js"></script>
 <script>
 (function () {
   var C = window.CAREER;
+  var MONTH = ['ม.ค.', 'ก.พ.', 'มี.ค.', 'เม.ย.', 'พ.ค.', 'มิ.ย.', 'ก.ค.', 'ส.ค.', 'ก.ย.', 'ต.ค.', 'พ.ย.', 'ธ.ค.'];
   function $(id) { return document.getElementById(id); }
   function esc(s) { return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]; }); }
   function safe(u) { u = String(u || ''); return (/^https:\/\//.test(u) || /^files\//.test(u)) ? esc(u) : '#'; }
   function icon(id) { return '<svg class="i" aria-hidden="true"><use href="#' + id + '"/></svg>'; }
-  function row(x, isClip) {
-    return '<a class="row" href="' + safe(x.url) + '" target="_blank" rel="noopener">' + icon(isClip ? 'i-play' : 'i-doc') +
-      '<span><span class="t">' + esc(x.title) + '</span><br><span class="d">' + esc([x.grade, x.detail].filter(Boolean).join(' · ')) + '</span></span>' +
-      '<span class="go">' + (isClip ? 'ดูคลิป' : 'เปิดไฟล์') + icon('i-out') + '</span></a>';
+
+  // date '2026-11-27' -> stamp "27 พ.ย." + "2569"
+  function stamp(d) {
+    var m = String(d || '').match(/^(\d{4})-(\d{2})-(\d{2})$/);
+    if (!m) return '<span class="stamp none" aria-hidden="true">ไม่ระบุ<small>วันที่</small></span>';
+    return '<span class="stamp">' + (+m[3]) + ' ' + MONTH[+m[2] - 1] + '<small class="tnum">' + (+m[1] + 543) + '</small></span>';
   }
-  function empty(msg) { return '<div class="empty">' + icon('i-wait') + '<span><b>' + msg + '</b>กำลังจัดเตรียม เร็ว ๆ นี้</span></div>'; }
-  $('school').innerHTML = '<b>' + esc(C.school) + '</b> · ' + esc(C.term);
-  $('by').textContent = C.teacher.name ? 'ครูผู้สอน ' + C.teacher.name + (C.teacher.position ? ' · ' + C.teacher.position : '') : '';
+
+  function entries(list, isClip, emptyMsg) {
+    var rows = list.map(function (x) {
+      return '<a class="entry" href="' + safe(x.url) + '" target="_blank" rel="noopener">' + stamp(x.date) +
+        '<span><span class="e-t">' + (x.grade ? '<span class="chip">' + esc(x.grade) + '</span>' : '') + esc(x.title) + '</span>' +
+        (x.detail ? '<br><span class="e-d">' + esc(x.detail) + '</span>' : '') + '</span>' +
+        '<span class="go">' + icon(isClip ? 'i-play' : 'i-doc') + (isClip ? 'ดูคลิป' : 'เปิดไฟล์') + '</span></a>';
+    }).join('');
+    if (!list.length) rows = '<div class="none-row"><span class="stamp none" aria-hidden="true">ยังไม่<small>ลงรายการ</small></span><span><b>' + emptyMsg + '</b>กำลังจัดเตรียม เร็ว ๆ นี้</span></div>';
+    return rows + '<div class="total"><span>รวม</span><span class="sum tnum">' + list.length + ' รายการ</span></div>';
+  }
+
+  $('school').innerHTML = '<b>' + esc(C.school) + '</b>';
+  $('term').textContent = C.term.replace(/^ภาคเรียนที่ /, '');
+  if (C.teacher.name) { $('owner').textContent = C.teacher.name + (C.teacher.position ? ' · ' + C.teacher.position : ''); }
+  else { $('owner').textContent = 'รอข้อมูลครูผู้สอน'; $('owner').className = 'blank'; }
+  $('plans').innerHTML = entries(C.plans || [], false, 'ยังไม่มีแผนการสอน');
+  $('clips').innerHTML = entries(C.clips || [], true, 'ยังไม่มีคลิป');
   $('foot').textContent = C.school + ' · อัปเดตล่าสุด ' + C.updated;
-  $('plans').innerHTML = C.plans.length ? C.plans.map(function (x) { return row(x, false); }).join('') : empty('ยังไม่มีแผนการสอน');
-  $('clips').innerHTML = C.clips.length ? C.clips.map(function (x) { return row(x, true); }).join('') : empty('ยังไม่มีคลิป');
 })();
 </script>
 </body>

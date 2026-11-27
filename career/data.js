@@ -6,9 +6,9 @@ window.CAREER = {
   updated: '27 พฤศจิกายน 2569',
   teacher: { name: '', position: '' }, // รอข้อมูลครูผู้สอน
   plans: [
-    // { title: '...', detail: '...', grade: 'ม.1', url: 'files/...pdf', type: 'pdf' }
+    // { date: '2026-12-01', title: '...', detail: '...', grade: 'ม.1', url: 'files/...pdf' }
   ],
   clips: [
-    // { title: '...', grade: 'ม.1', url: 'https://youtu.be/xxxxxxxxxxx' }
+    // { date: '2026-12-01', title: '...', grade: 'ม.1', url: 'https://youtu.be/xxxxxxxxxxx' }
   ]
 };
