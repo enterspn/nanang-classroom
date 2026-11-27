@@ -47,6 +47,6 @@ window.CLASSROOM = {
   ],
 
   clips: [
-    // { grade: 'm1', title: 'คาบ 1 ส่งให้สั้นที่สุด', url: 'https://youtu.be/xxxxxxxxxxx', note: '' }
+    { grade: 'm1', title: 'คลิปวิดีโอการสอน วิชาคอมพิวเตอร์', url: 'https://youtu.be/_KZwZY5wt6c', note: '' }
   ]
 };
