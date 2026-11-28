@@ -1,0 +1,126 @@
+/* ระบบห้องเรียนออนไลน์ โรงเรียนนาหนังพัฒนศึกษา — ใช้ร่วมกันทุกห้อง
+   ต่างกันแค่ --c (สีประจำวิชา) ที่ตั้งใน <body style> ของแต่ละห้อง */
+:root{
+  --ground:#F4F5F7; --page:#FFFFFF; --ink:#18202B; --ink-2:#4B5563; --ink-3:#6B7280;
+  --line:#E3E6EB; --line-2:#D3D8DF;
+  --c:#1D5FA8; --c-d:#14467F; --c-t:#EAF1FA;
+  --font:"Anuphan",system-ui,sans-serif;
+}
+*{box-sizing:border-box}
+html{scroll-padding-top:72px}
+body{margin:0;background:var(--ground);color:var(--ink);font:16.5px/1.65 var(--font);-webkit-font-smoothing:antialiased;font-variant-numeric:tabular-nums}
+::selection{background:var(--c-t);color:var(--ink)}
+:focus-visible{outline:3px solid var(--c);outline-offset:3px;border-radius:4px}
+a{color:inherit}
+.wrap{max-width:1000px;margin:0 auto;padding:0 20px}
+svg.i{width:20px;height:20px;flex:none;fill:none;stroke:currentColor;stroke-width:1.75;stroke-linecap:round;stroke-linejoin:round}
+
+/* ---------- school bar ---------- */
+.schoolbar{background:var(--page);border-bottom:1px solid var(--line)}
+.schoolbar .wrap{display:flex;justify-content:space-between;align-items:center;gap:12px;min-height:52px;flex-wrap:wrap;padding-top:8px;padding-bottom:8px}
+.schoolbar b{font-weight:600;font-size:15.5px}
+.schoolbar span{color:var(--ink-3);font-size:14px}
+
+/* ---------- the cover ---------- */
+.cover{margin-top:24px;background:var(--page);border:1px solid var(--line);border-radius:6px;display:grid;grid-template-columns:22px 1fr;overflow:hidden;
+  box-shadow:0 1px 2px rgba(24,32,43,.04),0 18px 36px -28px rgba(24,32,43,.35)}
+.spine{background:var(--c);position:relative}
+.cover-body{display:grid;grid-template-columns:1fr 280px;gap:28px;padding:30px 32px 28px}
+.subj-tile{width:52px;height:52px;border-radius:10px;background:var(--c-t);color:var(--c);display:grid;place-items:center;margin-bottom:16px}
+.subj-tile svg.i{width:28px;height:28px}
+.area{font-size:14.5px;color:var(--c);font-weight:600;margin:0}
+h1{font:700 clamp(30px,5.4vw,46px)/1.15 var(--font);margin:4px 0 10px;letter-spacing:-.01em;text-wrap:balance}
+.facts{display:flex;flex-wrap:wrap;gap:6px 18px;margin:0;padding:0;list-style:none;color:var(--ink-2);font-size:15px}
+.facts li{display:flex;gap:6px;align-items:baseline}
+.facts li b{font-weight:600;color:var(--ink)}
+.desc{margin:14px 0 0;color:var(--ink-2);max-width:56ch}
+
+.teacher{border-left:1px solid var(--line);padding-left:28px;display:flex;flex-direction:column;justify-content:center}
+.avatar{width:84px;height:84px;border-radius:50%;background:var(--c);color:#fff;display:grid;place-items:center;font:700 34px var(--font);overflow:hidden;margin-bottom:12px}
+.avatar img{width:100%;height:100%;object-fit:cover}
+.teacher .lbl{font-size:13.5px;color:var(--ink-3);margin:0}
+.teacher .nm{font-weight:700;font-size:19px;margin:0;line-height:1.35}
+.teacher .pos{color:var(--ink-2);font-size:15px;margin:0}
+
+/* ---------- table of contents ---------- */
+.toc{margin-top:16px;background:var(--page);border:1px solid var(--line);border-radius:6px;padding:16px 24px 10px}
+.toc h2{font-size:15px;font-weight:700;margin:0 0 4px;color:var(--ink-3);letter-spacing:.02em}
+.toc ol{list-style:none;margin:0;padding:0}
+.toc a{display:flex;align-items:baseline;gap:10px;text-decoration:none;padding:9px 0;border-top:1px solid var(--line)}
+.toc li:first-child a{border-top:0}
+.toc .t{font-weight:600;font-size:17px;display:flex;align-items:center;gap:10px}
+.toc .t svg.i{color:var(--c)}
+.toc .lead{flex:1;border-bottom:2px dotted var(--line-2);transform:translateY(-5px)}
+.toc .n{font-weight:600;color:var(--c);white-space:nowrap}
+.toc .n.zero{color:var(--ink-3);font-weight:500}
+.toc a:hover .t{color:var(--c)}
+
+/* ---------- grade filter ---------- */
+.filter{position:sticky;top:0;z-index:10;background:rgba(244,245,247,.94);backdrop-filter:blur(6px);margin-top:16px;border-bottom:1px solid var(--line)}
+.filter .wrap{display:flex;gap:6px;overflow-x:auto;padding:10px 20px;scrollbar-width:none}
+.filter .wrap::-webkit-scrollbar{display:none}
+.chip{flex:none;border:1px solid var(--line-2);background:var(--page);color:var(--ink-2);font:600 15px var(--font);padding:6px 14px;border-radius:999px;cursor:pointer}
+.chip:hover{border-color:var(--c);color:var(--c)}
+.chip[aria-pressed="true"]{background:var(--c);border-color:var(--c);color:#fff}
+.chip .n{font-weight:500;opacity:.8;margin-left:4px}
+
+/* ---------- sections ---------- */
+main{padding-bottom:48px}
+section.sec{margin-top:36px}
+.sh{display:flex;align-items:baseline;justify-content:space-between;gap:12px;padding-bottom:10px;border-bottom:2px solid var(--c);margin-bottom:14px}
+.sh h2{margin:0;font-size:24px;font-weight:700;line-height:1.25}
+.sh .cnt{color:var(--ink-3);font-size:15px}
+
+.list{background:var(--page);border:1px solid var(--line);border-radius:6px;overflow:hidden}
+a.item{display:grid;grid-template-columns:44px 1fr auto;gap:16px;align-items:center;padding:16px 20px;text-decoration:none;border-top:1px solid var(--line);transition:background .2s}
+a.item:first-child{border-top:0}
+a.item:hover{background:#FAFBFC}
+.ic{width:44px;height:44px;border-radius:8px;background:var(--c-t);color:var(--c);display:grid;place-items:center}
+.it{font-weight:600;font-size:17.5px;line-height:1.4;margin:0}
+.im{font-size:14.5px;color:var(--ink-3);margin:2px 0 0}
+.im .tag{display:inline-block;font-weight:600;color:var(--c);background:var(--c-t);border-radius:4px;padding:0 7px;margin-right:8px}
+.id{font-size:15px;color:var(--ink-2);margin:4px 0 0;max-width:68ch}
+.act{display:inline-flex;align-items:center;gap:6px;font-weight:600;font-size:15px;color:var(--c);border:1.5px solid var(--c);border-radius:6px;padding:7px 14px;white-space:nowrap;transition:background .2s,color .2s}
+a.item:hover .act{background:var(--c);color:#fff}
+
+.empty{background:var(--page);border:1px dashed var(--line-2);border-radius:6px;padding:22px 20px;display:flex;gap:14px;align-items:center;color:var(--ink-3)}
+.empty b{display:block;color:var(--ink-2);font-size:16.5px}
+
+/* clips */
+.clips{display:grid;gap:16px;grid-template-columns:repeat(auto-fill,minmax(290px,1fr))}
+.clip{background:var(--page);border:1px solid var(--line);border-radius:6px;overflow:hidden}
+.player{position:relative;display:block;width:100%;aspect-ratio:16/9;border:0;padding:0;cursor:pointer;background:#111 center/cover no-repeat}
+.player .pb{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:64px;height:64px;border-radius:50%;background:var(--c);color:#fff;display:grid;place-items:center;box-shadow:0 8px 24px -6px rgba(0,0,0,.5)}
+.player .pb svg.i{width:26px;height:26px;fill:currentColor;margin-left:3px}
+.player iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.clip .cap{padding:12px 16px 14px}
+
+/* teacher profile */
+.profile{background:var(--page);border:1px solid var(--line);border-radius:6px;display:grid;grid-template-columns:120px 1fr;gap:24px;padding:24px}
+.profile .avatar{width:120px;height:120px;font-size:46px;margin:0}
+.profile .nm{font-weight:700;font-size:22px;margin:0}
+.profile .pos{color:var(--ink-2);margin:0 0 10px}
+.profile dl{margin:0}
+.profile dl>div{display:grid;grid-template-columns:140px 1fr;gap:12px;padding:9px 0;border-top:1px solid var(--line)}
+.profile dt{color:var(--ink-3);font-size:14.5px}
+.profile dd{margin:0}
+.codes{display:flex;flex-wrap:wrap;gap:6px;margin-top:6px}
+.codes span{font-weight:600;font-size:14px;color:var(--c);background:var(--c-t);border-radius:4px;padding:1px 8px}
+
+footer{margin-top:20px;border-top:1px solid var(--line);background:var(--page);color:var(--ink-3);font-size:14.5px}
+footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;padding-top:20px;padding-bottom:24px}
+
+@media (max-width:760px){
+  .cover{grid-template-columns:12px 1fr}
+  .cover-body{grid-template-columns:1fr;gap:20px;padding:22px 20px}
+  .teacher{border-left:0;border-top:1px solid var(--line);padding:18px 0 0;flex-direction:row;align-items:center;justify-content:flex-start;gap:14px}
+  .avatar{width:56px;height:56px;font-size:24px;margin:0}
+  .toc{padding:12px 18px 6px}
+  a.item{grid-template-columns:40px 1fr;gap:12px;padding:14px 16px}
+  .ic{width:40px;height:40px}
+  a.item .act{grid-column:2;justify-self:start}
+  .profile{grid-template-columns:1fr;padding:20px}
+  .profile .avatar{width:88px;height:88px;font-size:34px}
+  .profile dl>div{grid-template-columns:1fr;gap:2px}
+}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
