@@ -78,7 +78,7 @@ a.item:hover{background:#FAFBFC}
 .ic{width:44px;height:44px;border-radius:8px;background:var(--c-t);color:var(--c);display:grid;place-items:center}
 .it{font-weight:600;font-size:17.5px;line-height:1.4;margin:0}
 .im{font-size:14.5px;color:var(--ink-3);margin:2px 0 0}
-.im .tag{display:inline-block;font-weight:600;color:var(--c);background:var(--c-t);border-radius:4px;padding:0 7px;margin-right:8px}
+.im .tag{display:inline-block;font-weight:600;color:var(--c);background:var(--c-t);border-radius:4px;padding:2px 8px;margin-right:8px}
 .id{font-size:15px;color:var(--ink-2);margin:4px 0 0;max-width:68ch}
 .act{display:inline-flex;align-items:center;gap:6px;font-weight:600;font-size:15px;color:var(--c);border:1.5px solid var(--c);border-radius:6px;padding:7px 14px;white-space:nowrap;transition:background .2s,color .2s}
 a.item:hover .act{background:var(--c);color:#fff}
@@ -105,7 +105,7 @@ a.item:hover .act{background:var(--c);color:#fff}
 .profile dt{color:var(--ink-3);font-size:14.5px}
 .profile dd{margin:0}
 .codes{display:flex;flex-wrap:wrap;gap:6px;margin-top:6px}
-.codes span{font-weight:600;font-size:14px;color:var(--c);background:var(--c-t);border-radius:4px;padding:1px 8px}
+.codes span{font-weight:600;font-size:14px;color:var(--c);background:var(--c-t);border-radius:4px;padding:3px 10px}
 
 footer{margin-top:20px;border-top:1px solid var(--line);background:var(--page);color:var(--ink-3);font-size:14.5px}
 footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;padding-top:20px;padding-bottom:24px}
