@@ -34,6 +34,6 @@ window.THAI = {
   ],
 
   clips: [
-    // { word: 'ชื่อคลิป', def: 'คำอธิบาย', url: 'https://youtu.be/xxxxxxxxxxx' }
+    { word: 'คลิปการสอน การเขียนแผนภาพความคิด', kind: 'คลิป', def: 'คลิปการสอนของครูสุภาวดี เรื่อง การเขียนแผนภาพความคิดจากการอ่าน ม.2', url: 'https://youtu.be/2ULPXuMAtFE', type: 'video' }
   ]
 };
