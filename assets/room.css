@@ -1,7 +1,7 @@
 /* ระบบห้องเรียนออนไลน์ โรงเรียนนาหนังพัฒนศึกษา — ใช้ร่วมกันทุกห้อง
    ต่างกันแค่ --c (สีประจำวิชา) ที่ตั้งใน <body style> ของแต่ละห้อง */
 :root{
-  --ground:#F4F5F7; --page:#FFFFFF; --ink:#18202B; --ink-2:#4B5563; --ink-3:#6B7280;
+  --ground:#F4F5F7; --page:#FFFFFF; --ink:#18202B; --ink-2:#4B5563; --ink-3:#596170;
   --line:#E3E6EB; --line-2:#D3D8DF;
   --c:#1D5FA8; --c-d:#14467F; --c-t:#EAF1FA;
   --font:"Anuphan",system-ui,sans-serif;
@@ -124,3 +124,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;
   .profile dl>div{grid-template-columns:1fr;gap:2px}
 }
 @media (prefers-reduced-motion:reduce){*{transition:none!important}}
+
+/* without JavaScript the grade filter cannot work, so it only appears when JS runs */
+.filter{display:none}
+.js .filter{display:block}
